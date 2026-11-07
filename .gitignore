@@ -1,0 +1,17 @@
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Virtual Machines (do not commit virtual hard disks or ISOs)
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.iso
+*.nvram
+
+# Logs
+*.log
