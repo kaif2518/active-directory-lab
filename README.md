@@ -150,7 +150,7 @@ lab.local
   1. Minimum character length.
   2. Character diversity (Uppercase, Lowercase, Numbers, Symbols).
   3. Strict prohibition of the user's logon name or full name within the password.
-  - Compliant password `Mancity@2026` was successfully verified and accepted.
+  - Compliant password `!@#$%^78` was successfully verified and accepted.
 
 ### Scenario 2: Account Lockout Policy & Unlock Workflow
 - **Objective:** Defend against automated brute-force password guessing attacks.
